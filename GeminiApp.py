@@ -6,8 +6,9 @@ st.set_page_config(page_title="My Gemini Clone", page_icon="✨", layout="center
 st.title("✨ My Gemini AI Assistant")
 st.write("Welcome! This is your custom AI agent.")
 
-# 2. Add your Gemini API Key here
-API_KEY = "AIzaSyCUQNjKFrTfC_m_GD4NdWsF0LlBJ_8vybs"
+# 2.Add your Gemini API Key here 
+import streamlit as st
+API_KEY = st.secrets["GEMINI_API_KEY"]
 
 # 3. Initialize Chat History Memory
 if "messages" not in st.session_state:
