@@ -7,7 +7,7 @@ st.title("✨ My Gemini AI Assistant")
 st.write("Welcome! This is your custom AI agent.")
 
 # 2. Add your Gemini API Key here
-API_KEY = "AQ.Ab8RN6I-osWzLiyXCCJRVqrZVgkE77E6ZcVJGts13bSZkIEwxg"
+API_KEY = "AIzaSyCUQNjKFrTfC_m_GD4NdWsF0LlBJ_8vybs"
 
 # 3. Initialize Chat History Memory
 if "messages" not in st.session_state:
